@@ -7,7 +7,7 @@ export default defineConfig({
         port: 3000,
         proxy: {
             "/api": {
-                target: "http://localhost:5000",
+                target: "https://social-media-app-cinaraprlr.vercel.app:5000",
                 changeOrigin: true
             }
         }

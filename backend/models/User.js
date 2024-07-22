@@ -46,14 +46,14 @@ const userSchema = new mongoose.Schema({
         {
             type: mongoose.Schema.Types.ObjectId,
             ref: "Post",
-            defauly: []
+            default: []
         }
     ],
     savedPosts: [
         {
             type: mongoose.Schema.Types.ObjectId,
             ref: "Post",
-            defauly: []
+            default: []
         }
     ]
 }, { timestamps: true })
